@@ -5,7 +5,7 @@ int main() {
   scanf ("%lf%lf", &w, &h);
   BMI = w * 10000 / (h*h);
   if(BMI<18.5){
-    printf("UNDERWEIGH\n");
+    printf("UNDERWEIGHT\n");
   }else if(BMI<25){
     printf("NORMAL\n");
   }else if(BMI<30){
