@@ -23,7 +23,5 @@ int main() {
       tong_tien = 50LL * 1678 + 50LL * 1734 + 100LL * 2536 + 100LL * 2834 + 2927LL * (k-400);
   }
   printf ("%d",tong_tien);
-  }
-
   return 0;
 }
