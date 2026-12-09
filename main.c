@@ -2,8 +2,8 @@
 
 int main() {
  int k;
-  if (scanf("%d" , &k) !=1) ;
-  long long tong_tien = 0;
+  scanf("%d", &k);
+  long long tong_tien;
   if(k<=50){
     tong_tien = 1LL * k * 1678;
   }
