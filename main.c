@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  float gpa, min;
+  double gpa, min;
   int sbv;
   if (sbv > 3){
     printf("FAIL_ATTENDANCE\n");
