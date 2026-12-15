@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main() 
+int main(){
  int d, m, y, nhuan, songay;
  scanf("%d%d%d", %d, %m, %y);
  if (y % 400 == 0) {
