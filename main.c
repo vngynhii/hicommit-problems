@@ -3,11 +3,11 @@
 int main(){
  int d, m, y, nhuan, songay;
  scanf("%d%d%d", &d, &m, &y);
- if (y % 400 == 0) {
+ if(y % 400 == 0){
    nhuan = 1;
- }else if(y % 100 == 0) {
+ }else if(y % 100 == 0){
    nhuan = 0;
- }else if(y % 4 == 0) {
+ }else if(y % 4 == 0){
    nhuan = 1;
  }else{
    nhuan = 0;
@@ -23,7 +23,7 @@ int main(){
    }else{
      songay = 0;
    }
- if(y >= 1 && d<= 1 && d <= songay){
+ if(y >= 1 && d >= 1 && d <= songay){
    printf("VALID\n");
  }else{
    printf("INVALID\n");
