@@ -2,10 +2,10 @@
 
 int main() {
   int n;
-  scanf(%d,%n);
+  scanf("%d",&n);
   int S=0;
-  for (int i=1; i<=n, i++){
+  for (int i=1; i<=n; i++){
     S+=i;
-  }printf("%d", S)
+  }printf("%d", S);
   return 0;
 }
