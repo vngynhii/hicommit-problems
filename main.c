@@ -4,7 +4,7 @@ int main() {
   int n, i;
   scanf("%d", &n);
   if (n<2){
-    printf("NO")
+    printf("NO");
   }else{
     for(i=2;i*i<=n;i++){
       if (n%i==0){
