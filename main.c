@@ -5,7 +5,7 @@ int main() {
   scanf("%d", &n);
   long long giaithua = 1;
   for(int i=2; i<=n; i++){
-    giaithua *=1;
+    giaithua *=i;
   }printf("%lld",giaithua);
   return 0;
 }
