@@ -2,7 +2,7 @@
 
 int main() {
   int n, a;
-  int duong=0, am=0,so=0;
+  int duong=0, am=0,khong=0;
   scanf("%d",&n);
   for(int i=0; i<0; i++){
    scanf("%d",&a);
