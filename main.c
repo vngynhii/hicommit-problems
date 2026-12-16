@@ -4,7 +4,7 @@ int main() {
   int n, a;
   int duong=0, am=0, khong=0;
   scanf("%d",&n);
-  for(int i=0; i<0; i++){
+  for(int i=0; i<n; i++){
    scanf("%d", &a);
   if(a>0){
     duong++;
